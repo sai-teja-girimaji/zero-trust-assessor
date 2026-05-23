@@ -1,0 +1,21 @@
+{
+  "name": "zero-trust-maturity-assessor",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Assess your organization's Zero Trust maturity across the five CISA ZTMM pillars.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "html-to-image": "^1.11.13",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^5.4.11"
+  }
+}
